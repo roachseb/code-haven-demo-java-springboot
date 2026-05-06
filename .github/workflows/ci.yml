@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   ci:
-    uses: code-haven/code-haven/.github/workflows/devsecops.yml@main
+    uses: roachseb/code-haven/.github/workflows/devsecops.yml@main
     with:
       java_version: '21'
       java_distribution: 'temurin'

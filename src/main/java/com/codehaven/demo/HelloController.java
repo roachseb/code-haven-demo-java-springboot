@@ -11,10 +11,7 @@ public class HelloController {
 
     @GetMapping("/")
     public Map<String, String> root() {
-        return Map.of(
-            "message", "Hello from Code Haven Java demo!",
-            "version", "1.0.0"
-        );
+        return Map.of("message", "Hello from Code Haven Java demo!", "version", "1.0.0");
     }
 
     @GetMapping("/health")
